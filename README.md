@@ -38,7 +38,6 @@ As a DevOps Engineer, I focus on infrastructure automation, cloud-native deploym
 ### 📂 Featured Projects
 
 * **[gumbs.me](https://gumbs.me/) | [Source](https://github.com/nickgumbs/gumbs.website):** My personal website, built as a static site and fully managed with **Terraform**. The entire infrastructure (hosting, DNS, CDN) is defined as code, not just deployed with it.
-* **cloudtracker** *(private)*: Automates tracking of cloud resources and costs, turning visibility into savings.
 
 ### 🎯 Where I'm Headed
 I'm working toward **Cloud Solutions Architect** roles, helping organizations turn cloud strategy into production reality. My combination of QE rigor and DevOps execution gives me a unique perspective on building systems that actually work.
