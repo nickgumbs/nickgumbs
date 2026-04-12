@@ -6,7 +6,7 @@ Cloud-focused DevOps Engineer with 5+ years of experience supporting cloud-nativ
 
 * **AWS Solutions Architect - Associate** (May 2025 - May 2028)
 
-### 🔬 From Quality Engineering to Cloud & DevOps
+### 🔬 From Quality Engineering to DevOps
 My QE background is my edge. Years of building automation frameworks taught me to think in systems, catch failures early, and design for observability from day one.
 
 * **Test Automation at Scale:** Designed CI-integrated automation frameworks using **Playwright**, **Cypress**, and **GitHub Actions**, reducing regression execution time by 63% (from 8 hours to under 3 hours).
