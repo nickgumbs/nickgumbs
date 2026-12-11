@@ -1,5 +1,5 @@
 
-Started in QA, spent years breaking things on purpose, and now I build the infrastructure and still try to break it before anyone else does.
+Started in QA, spent years breaking things on purpose. Now I build the infrastructure and still try to break it before anyone else does.
 
 * ☁️ Mostly AWS and GCP, with Terraform, Pulumi, Kubernetes, and Helm
 * 🧪 QE: Playwright, Cypress, and a lot of Locust load tests 
