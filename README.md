@@ -1,6 +1,6 @@
 # Hi, I'm Nick 👋
 
-DevOps / Cloud engineer. I started in QA, spent years breaking things on purpose, and now I build the infrastructure (and still try to break it before anyone else does).
+DevOps / Cloud engineer. I started in QA, spent years breaking things on purpose, and now I build the infrastructure and still try to break it before anyone else does.
 
 * ☁️ Mostly AWS and GCP, with Terraform, Pulumi, Kubernetes, and Helm
 * 🧪 QE: Playwright, Cypress, and a lot of Locust load tests 
